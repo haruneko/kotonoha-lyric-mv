@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+# [render_queue 11-26] キューの CLI。docs/render_board.md に使い方。
+#   rq start | stop | pause | resume | board | list [状態] | status <id> | log <id>
+#   rq submit --name N --cmd 'bash …' [--slot blender|cpu2d] [--prio 0|1|2] [--est 分] [--owner 名] [--section 区間]
+#             [--frames a-b] [--out 出力dir] [--progress 描いている途中のdir] [--expect コマ数] [--after id,…] [--guard 有れば止めるpath,…]
+#             [--cpu 重み] [--mem 必要GB] [--group G] [--notes …]
+#   rq split  --name N --cmd-template '… {f0} {f1} {t0} {t1} {i} …' --range a-b(含まない終わり) --spf 秒/コマ --startup 起動秒 [--max-min 10] [submit と同じ他の引数]
+#             （{out} {progress} もテンプレートに使える。--out/--progress にも {i} を書く）
+#   rq cancel <id> | bump <id> <優先度> | retry <id>（failed/cancelled を pending へ）
+#   rq section <key> k=v …（progress_1080.json の区間の欄を書き換え）| rq task add <区間> <中身> | rq task done <id>
+import argparse, json, os, signal, subprocess, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rqlib as R
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def runner_pid():
+    try:
+        pid = int(open(R.d('runner.pid')).read())
+        if 'runner.py' in open(f'/proc/{pid}/cmdline').read():
+            return pid
+    except (FileNotFoundError, ValueError, ProcessLookupError):
+        pass
+    return None
+
+
+def wake():
+    open(R.d('WAKE'), 'w').close()
+
+
+def cmd_start(a):
+    R.ensure_dirs()
+    pid = runner_pid()
+    if pid:
+        print(f'既に動いている pid={pid}'); return
+    subprocess.Popen(['setsid', 'nohup', sys.executable, f'{HERE}/runner.py'], cwd=R.ROOT,
+                     stdout=open(R.d('runner.log'), 'a'), stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                     start_new_session=True)
+    time.sleep(1.5)
+    print(f'起動 pid={runner_pid()}')
+
+
+def cmd_stop(a):
+    pid = runner_pid()
+    if not pid:
+        print('動いていない'); return
+    os.kill(pid, signal.SIGTERM); print(f'止めた pid={pid}（走っている仕事は最後まで走る）')
+
+
+def parse_frames(s):
+    if not s:
+        return None
+    a, b = s.split('-'); return [int(a), int(b)]
+
+
+def base_kw(a):
+    return dict(priority=a.prio, slot=a.slot, est_min=a.est, owner=a.owner, section=a.section, frames=parse_frames(a.frames),
+                out_dir=a.out or '', progress_dir=a.progress or '', expect_frames=a.expect, notes=a.notes or '',
+                after=[x for x in (a.after or '').split(',') if x], guard_absent=[x for x in (a.guard or '').split(',') if x],
+                cpu=a.cpu, mem_gb=a.mem, stuck_min=a.stuck_min, group=a.group or '', name=a.name, cwd=a.cwd or R.ROOT)
+
+
+def cmd_submit(a):
+    if a.json:
+        j = R.make_job(**json.load(open(a.json)))
+    else:
+        j = R.make_job(command=a.cmd, **base_kw(a))
+    print(R.submit(j)); wake()
+
+
+def cmd_split(a):
+    f0, f1 = parse_frames(a.range)
+    plan = R.chunk_plan(f0, f1, a.spf, a.startup, a.max_min)
+    fps = 24.0
+    grp = a.group or R.new_id(a.owner, a.name)
+    ids = []
+    for i, (x, y) in enumerate(plan):
+        sub = dict(f0=x, f1=y, t0=f'{x / fps:.4f}', t1=f'{y / fps:.4f}', i=f'{i:02d}', n=y - x)
+        kw = base_kw(a)
+        kw['out_dir'] = (a.out or '').format(**sub); kw['progress_dir'] = (a.progress or '').format(**sub)
+        sub.update(out=kw['out_dir'], progress=kw['progress_dir'])
+        kw['guard_absent'] = [g.format(**sub) for g in kw['guard_absent']]
+        kw.update(name=f'{a.name}-c{i:02d}', frames=[x, y], expect_frames=a.expect if a.expect is not None else y - x,
+                  est_min=round((a.startup + a.spf * (y - x)) / 60, 1), group=grp)
+        j = R.make_job(command=a.cmd_template.format(**sub), **kw)
+        ids.append(R.submit(j))
+    print(f'group={grp} chunks={len(plan)} ' + ' '.join(f'{x}-{y}' for x, y in plan))
+    for i in ids:
+        print(i)
+    wake()
+
+
+def cmd_list(a):
+    sts = [a.state] if a.state else ['running', 'pending', 'failed']
+    for s in sts:
+        js = R.jobs(s)
+        if s == 'pending':
+            js.sort(key=lambda j: (j['priority'], j['submitted']))
+        print(f'-- {s} ({len(js)})')
+        for j in js:
+            print(f"  p{j['priority']} {j['slot']:7} {j.get('est_min')}m {j['id']}  [{j.get('section', '')}] {j.get('slot_name', '')}")
+
+
+def cmd_status(a):
+    s, p = R.find(a.id)
+    if not s:
+        sys.exit('無い')
+    print(s); print(open(p).read())
+
+
+def cmd_log(a):
+    os.execvp('tail', ['tail', '-n', '40', R.d('logs', f'{a.id}.log')])
+
+
+def cmd_cancel(a):
+    with R.qlock():
+        s, p = R.find(a.id)
+        if s == 'pending':
+            j = R.read_json(p); R.move(j, 'pending', 'cancelled'); print('取り消した')
+        elif s == 'running':
+            open(R.d('jobs', 'running', f'{a.id}.cancel'), 'w').close()
+            print('走っている物は次の見回りで止める（Windows の blender.exe は残ることがある：tasklist.exe で確認）')
+        else:
+            print(f'状態 {s}：何もしない')
+    wake()
+
+
+def cmd_bump(a):
+    with R.qlock():
+        s, p = R.find(a.id)
+        if s != 'pending':
+            sys.exit(f'pending ではない（{s}）')
+        j = R.read_json(p); j['priority'] = a.prio; R.write_json(p, j)
+    print('ok'); wake()
+
+
+def cmd_retry(a):
+    with R.qlock():
+        s, p = R.find(a.id)
+        if s not in ('failed', 'cancelled'):
+            sys.exit(f'状態 {s}')
+        j = R.read_json(p); j['attempts'] = 0; R.move(j, s, 'pending')
+    print('ok'); wake()
+
+
+def cmd_board(a):
+    import board
+    board.write_board(); print(open(R.d('board.md')).read())
+
+
+def cmd_section(a):
+    with R.qlock():
+        pr = R.read_json(R.d('progress_1080.json'), {'sections': [], 'tasks': []})
+        s = next((x for x in pr['sections'] if x['key'] == a.key), None)
+        if s is None:
+            s = {'key': a.key}; pr['sections'].append(s)
+        for kv in a.kv:
+            k, v = kv.split('=', 1)
+            s[k] = int(v) if v.isdigit() else v
+        s['updated'] = time.strftime('%F %T')
+        R.write_json(R.d('progress_1080.json'), pr)
+    print(json.dumps(s, ensure_ascii=False)); wake()
+
+
+def cmd_task(a):
+    with R.qlock():
+        pr = R.read_json(R.d('progress_1080.json'), {'sections': [], 'tasks': []})
+        if a.op == 'add':
+            tid = f"T{len(pr['tasks']) + 1:02d}"
+            pr['tasks'].append(dict(id=tid, section=a.args[0], text=' '.join(a.args[1:]), status='todo', owner=''))
+            print(tid)
+        else:
+            t = next(t for t in pr['tasks'] if t['id'] == a.args[0])
+            if a.op == 'done':
+                t['status'] = 'done'
+            else:   # take <id> <担当>
+                t['status'] = 'doing'; t['owner'] = ' '.join(a.args[1:])
+        R.write_json(R.d('progress_1080.json'), pr)
+    wake()
+
+
+def main():
+    ap = argparse.ArgumentParser(prog='rq')
+    sp = ap.add_subparsers(dest='c', required=True)
+    for n in ('start', 'stop', 'board'):
+        sp.add_parser(n)
+    sp.add_parser('pause'); sp.add_parser('resume')
+
+    def jobargs(p):
+        p.add_argument('--name', default='job'); p.add_argument('--slot', default='blender', choices=['blender', 'cpu2d'])
+        p.add_argument('--prio', type=int, default=1); p.add_argument('--est', type=float, default=5)
+        p.add_argument('--owner', default=os.environ.get('RQ_OWNER', '?')); p.add_argument('--section', default='')
+        p.add_argument('--frames'); p.add_argument('--out'); p.add_argument('--progress'); p.add_argument('--expect', type=int)
+        p.add_argument('--after'); p.add_argument('--guard'); p.add_argument('--cpu', type=int, default=1)
+        p.add_argument('--mem', type=float, default=1.0); p.add_argument('--stuck-min', type=float); p.add_argument('--group'); p.add_argument('--notes'); p.add_argument('--cwd')
+    p = sp.add_parser('submit'); jobargs(p); p.add_argument('--cmd'); p.add_argument('--json')
+    p = sp.add_parser('split'); jobargs(p); p.add_argument('--cmd-template', required=True); p.add_argument('--range', required=True)
+    p.add_argument('--spf', type=float, required=True); p.add_argument('--startup', type=float, default=120); p.add_argument('--max-min', type=float, default=10)
+    p = sp.add_parser('list'); p.add_argument('state', nargs='?')
+    for n in ('status', 'log', 'cancel', 'retry'):
+        sp.add_parser(n).add_argument('id')
+    p = sp.add_parser('bump'); p.add_argument('id'); p.add_argument('prio', type=int)
+    p = sp.add_parser('section'); p.add_argument('key'); p.add_argument('kv', nargs='*')
+    p = sp.add_parser('task'); p.add_argument('op', choices=['add', 'done', 'take']); p.add_argument('args', nargs='+')
+    a = ap.parse_args()
+    R.ensure_dirs()
+    if a.c == 'pause':
+        open(R.d('PAUSE'), 'w').close(); print('PAUSE'); return
+    if a.c == 'resume':
+        try:
+            os.remove(R.d('PAUSE'))
+        except FileNotFoundError:
+            pass
+        wake(); print('resume'); return
+    globals()['cmd_' + a.c](a)
+
+
+if __name__ == '__main__':
+    main()

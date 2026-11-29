@@ -1,0 +1,120 @@
+{
+ "about": "[11-27 本番 v3] v2 に、1S・2S の入りを 3S と同じ言葉の奔流（白飛びあり・暗転なし）に替えた物。2S は 2B の最後の場面を白まで動かし、白の下で切り替え。音は作者の WAV。",
+ "frames": 7498,
+ "audio": "assets/kotonoha_master_20261128_v3.wav",
+ "fallback": "out/tests/pa_full_v63g_rough.mp4",
+ "sections": [
+  {
+   "name": "A1",
+   "a": 0,
+   "b": 722,
+   "dir": "out/work/r1080/a1/seq2/F",
+   "pattern": "f_%05d.png",
+   "first": 0
+  },
+  {
+   "name": "題字",
+   "a": 722,
+   "b": 1052,
+   "dir": "out/work/r1080/a1/seq2/F",
+   "pattern": "f_%05d.png",
+   "first": 722
+  },
+  {
+   "name": "A2",
+   "a": 1052,
+   "b": 1716,
+   "dir": "out/work/r1080/a2/seq/F",
+   "pattern": "f_%05d.png",
+   "first": 1052
+  },
+  {
+   "name": "B（入りの奔流）",
+   "a": 1716,
+   "b": 2371,
+   "dir": "out/work/r1080/bm/entry1s_1080t/out_B_b/F",
+   "pattern": "f_%05d.png",
+   "first": 1716
+  },
+  {
+   "name": "1S の頭（奔流の着地）",
+   "a": 2371,
+   "b": 2416,
+   "dir": "out/work/r1080/bm/entry1s_1080t/out_1S_head_b/F",
+   "pattern": "f_%05d.png",
+   "first": 2371
+  },
+  {
+   "name": "1S さらさら",
+   "a": 2416,
+   "b": 3094,
+   "dir": "out/work/r1080/s1/s1r_v3sand/seq/F",
+   "pattern": "f_%05d.png",
+   "first": 2416
+  },
+  {
+   "name": "間奏1",
+   "a": 3094,
+   "b": 3410,
+   "dir": "out/work/r1080/il1/seq/F",
+   "pattern": "f_%05d.png",
+   "first": 3094
+  },
+  {
+   "name": "2A",
+   "a": 3410,
+   "b": 4087,
+   "dir": "out/work/r1080/s2a/seq_fx1/F",
+   "pattern": "f_%05d.png",
+   "first": 3410
+  },
+  {
+   "name": "2B（入りの奔流、最後の場面を白まで）",
+   "a": 4087,
+   "b": 4742,
+   "dir": "out/work/r1080/s2b/entry2s_1080g/out_2B_b/F",
+   "pattern": "f_%05d.png",
+   "first": 4087
+  },
+  {
+   "name": "2S の頭（奔流・白・抗え）",
+   "a": 4742,
+   "b": 4787,
+   "dir": "out/work/r1080/s2b/entry2s_1080g/out_2S_head_b/F",
+   "pattern": "f_%05d.png",
+   "first": 4742
+  },
+  {
+   "name": "2S 星座 v7b＋間奏2 空 B",
+   "a": 4787,
+   "b": 5993,
+   "dir": "out/work/r1080/s2/final_v8/seq/F",
+   "pattern": "f_%05d.png",
+   "first": 4787
+  },
+  {
+   "name": "奔流＋3S（りりせだけ 2 コマ）",
+   "a": 5993,
+   "b": 6620,
+   "dir": "out/work/r1080/s3cs/seq/F",
+   "pattern": "f_%05d.png",
+   "first": 5993
+  },
+  {
+   "name": "3S の終わり〜1A′ の頭（W3、りりせだけ 2 コマ）",
+   "a": 6620,
+   "b": 6812,
+   "dir": "out/work/r1080/s3end/r1080_w3cs/seq_f8/F",
+   "pattern": "f_%05d.png",
+   "first": 6620
+  },
+  {
+   "name": "1A′後半",
+   "a": 6812,
+   "b": 7498,
+   "dir": "out/work/r1080/a1r/r1080_end2/seq_end2/F",
+   "pattern": "f_%05d.png",
+   "first": 6812
+  }
+ ]
+}

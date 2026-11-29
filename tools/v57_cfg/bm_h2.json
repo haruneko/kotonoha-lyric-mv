@@ -1,0 +1,1 @@
+{"src": "out/work/lyfall_v35/bm_src_text", "dst": "out/work/lyfall_v57/bm_text_h2", "t0": 43.82, "lines": ["B1-1", "B1-2", "B2-1", "B2-2"], "f_range": [653, 1220], "nproc": 10, "blobs": [{"id": "A2-4tail", "f": 655, "box": [0, 0, 480, 200], "tlow": 71.2}], "arr_mode": "track", "grow": true, "patch_from": [["B1-2", 9, 960, 414, 69, 438, 114]]}

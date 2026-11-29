@@ -1,0 +1,4177 @@
+{
+ "note": "2S 言葉の星座 v7 の空の地図（tools/r1080/s2_constellation_v7.py）。vec は 2S の世界の向き（tools/s2sky_gc_v1.py の空：台帳の星 STARV に R を掛けた後と同じ世界。x＝東、y＝北、z＝上、az は +y から +x へ）。画への写しは sabi2_v8_sky.project と同じ（カメラ rec.cam.fwd・lens、fp＝lens/36·W、上は世界の z）。カット 7 は EXTRA_DY（スワイプ）も足す。",
+ "world": {
+  "R_3S_to_2S": [
+   [
+    0.79663868,
+    -0.08951477,
+    0.59779086
+   ],
+   [
+    0.0568546,
+    0.99568582,
+    0.07333003
+   ],
+   [
+    -0.60177601,
+    -0.02443038,
+    0.79829117
+   ]
+  ],
+  "apex_az_deg": -17.85,
+  "apex_el_deg": 7.12
+ },
+ "glyph": {
+  "font": "BIZ UD 明朝（sb_v7_panels.MIN）",
+  "px_1080": 31,
+  "unlit_rgb": [
+   128,
+   138,
+   172
+  ],
+  "lit_rgb": [
+   246,
+   208,
+   152
+  ],
+  "glow_rgb": [
+   255,
+   192,
+   112
+  ],
+  "star_rgb": [
+   226,
+   234,
+   252
+  ]
+ },
+ "peel": {
+  "t0": 223.82,
+  "per_const_s": 0.5,
+  "per_star_s": 0.08,
+  "rise_px_per_s_1080": 90,
+  "glyph_fade_s": 1.4,
+  "star_point_continues": true
+ },
+ "handover": {
+  "t": 227.7083,
+  "frame_out": 5464,
+  "frame_in": 5465,
+  "stars_1080": [
+   {
+    "const": 4,
+    "star": 0,
+    "ch": "舞",
+    "x": 474.12310791015625,
+    "y": 30.662619140623633,
+    "vy": -90.0,
+    "x_peel": 474.12310791015625,
+    "y_peel": 380.609619140625,
+    "in_frame": true,
+    "peel_t": 223.82,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 4,
+    "star": 1,
+    "ch": "い",
+    "x": 494.64324951171875,
+    "y": -26.59142138671899,
+    "vy": -90.0,
+    "x_peel": 494.64324951171875,
+    "y_peel": 316.15557861328125,
+    "in_frame": false,
+    "peel_t": 223.9,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 4,
+    "star": 2,
+    "ch": "散",
+    "x": 567.39501953125,
+    "y": 15.305081298826451,
+    "vy": -90.0,
+    "x_peel": 567.39501953125,
+    "y_peel": 350.8520812988281,
+    "in_frame": true,
+    "peel_t": 223.98,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 4,
+    "star": 3,
+    "ch": "る",
+    "x": 619.0042724609375,
+    "y": -16.07698046875055,
+    "vy": -90.0,
+    "x_peel": 619.0042724609375,
+    "y_peel": 312.27001953125,
+    "in_frame": true,
+    "peel_t": 224.06,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 4,
+    "star": 4,
+    "ch": "声",
+    "x": 646.8375244140625,
+    "y": -60.24319140625198,
+    "vy": -90.0,
+    "x_peel": 646.8375244140625,
+    "y_peel": 260.90380859375,
+    "in_frame": false,
+    "peel_t": 224.14,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 0,
+    "ch": "星",
+    "x": 145.52117919921875,
+    "y": -247.81363818359512,
+    "vy": -90.0,
+    "x_peel": 145.52117919921875,
+    "y_peel": 57.13336181640625,
+    "in_frame": false,
+    "peel_t": 224.32,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 1,
+    "ch": "達",
+    "x": 179.10113525390625,
+    "y": -178.95476367187524,
+    "vy": -90.0,
+    "x_peel": 179.10113525390625,
+    "y_peel": 118.792236328125,
+    "in_frame": false,
+    "peel_t": 224.4,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 2,
+    "ch": "が",
+    "x": 238.2493896484375,
+    "y": -225.7008391113298,
+    "vy": -90.0,
+    "x_peel": 238.2493896484375,
+    "y_peel": 64.84616088867188,
+    "in_frame": false,
+    "peel_t": 224.48,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 3,
+    "ch": "降",
+    "x": 234.271484375,
+    "y": -134.9078520507818,
+    "vy": -90.0,
+    "x_peel": 234.271484375,
+    "y_peel": 148.43914794921875,
+    "in_frame": false,
+    "peel_t": 224.56,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 4,
+    "ch": "り",
+    "x": 276.118896484375,
+    "y": -150.97069995117386,
+    "vy": -90.0,
+    "x_peel": 276.118896484375,
+    "y_peel": 125.17630004882812,
+    "in_frame": false,
+    "peel_t": 224.64,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 5,
+    "ch": "注",
+    "x": 269.9083251953125,
+    "y": -62.276101562500855,
+    "vy": -90.0,
+    "x_peel": 269.9083251953125,
+    "y_peel": 206.6708984375,
+    "in_frame": false,
+    "peel_t": 224.72,
+    "screen_space_after_peel": true
+   },
+   {
+    "const": 5,
+    "star": 6,
+    "ch": "ぐ",
+    "x": 348.11248779296875,
+    "y": -70.82240893554916,
+    "vy": -90.0,
+    "x_peel": 348.11248779296875,
+    "y_peel": 190.92459106445312,
+    "in_frame": false,
+    "peel_t": 224.79999999999998,
+    "screen_space_after_peel": true
+   }
+  ]
+ },
+ "constellations": [
+  {
+   "id": 0,
+   "phrase": "ららららららら",
+   "source": "曲D",
+   "center_az_deg": -37.4,
+   "center_el_deg": 0.6,
+   "size_deg": 6.0,
+   "rot_deg": -8,
+   "lit_cut": 2,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.649634,
+      0.759466,
+      0.034443
+     ],
+     "glyph_rot_deg": 11.66,
+     "glyph_scale": 0.92,
+     "mag": 1.0,
+     "lit_t": 200.0,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.629254,
+      0.777199,
+      -0.001322
+     ],
+     "glyph_rot_deg": 11.77,
+     "glyph_scale": 1.034,
+     "mag": 0.861,
+     "lit_t": 200.8824,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.625688,
+      0.779734,
+      0.023022
+     ],
+     "glyph_rot_deg": -4.22,
+     "glyph_scale": 1.0,
+     "mag": 0.934,
+     "lit_t": 201.1765,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.610022,
+      0.792367,
+      0.005346
+     ],
+     "glyph_rot_deg": 11.81,
+     "glyph_scale": 0.921,
+     "mag": 0.994,
+     "lit_t": 201.7647,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.601991,
+      0.797988,
+      0.028666
+     ],
+     "glyph_rot_deg": -0.72,
+     "glyph_scale": 0.921,
+     "mag": 0.971,
+     "lit_t": 202.0588,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.571439,
+      0.820637,
+      0.003644
+     ],
+     "glyph_rot_deg": -5.5,
+     "glyph_scale": 0.969,
+     "mag": 0.898,
+     "lit_t": 202.9412,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.559762,
+      0.828399,
+      -0.020531
+     ],
+     "glyph_rot_deg": 8.25,
+     "glyph_scale": 1.042,
+     "mag": 0.551,
+     "lit_t": 203.0612,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 1,
+   "phrase": "らららららららら",
+   "source": "曲D",
+   "center_az_deg": 41.0,
+   "center_el_deg": -2.0,
+   "size_deg": 5.0,
+   "rot_deg": -10,
+   "lit_cut": 4,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.620324,
+      0.782812,
+      -0.049028
+     ],
+     "glyph_rot_deg": -2.26,
+     "glyph_scale": 0.969,
+     "mag": 1.0,
+     "lit_t": 207.6471,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.623811,
+      0.781224,
+      -0.023425
+     ],
+     "glyph_rot_deg": -5.59,
+     "glyph_scale": 0.996,
+     "mag": 0.631,
+     "lit_t": 207.9412,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.641805,
+      0.766114,
+      -0.033986
+     ],
+     "glyph_rot_deg": -3.87,
+     "glyph_scale": 1.022,
+     "mag": 0.986,
+     "lit_t": 208.2353,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.651993,
+      0.758113,
+      -0.013033
+     ],
+     "glyph_rot_deg": 5.03,
+     "glyph_scale": 0.933,
+     "mag": 0.989,
+     "lit_t": 208.8235,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.662089,
+      0.748486,
+      -0.03751
+     ],
+     "glyph_rot_deg": 0.84,
+     "glyph_scale": 0.927,
+     "mag": 0.781,
+     "lit_t": 209.1176,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.676635,
+      0.734766,
+      -0.047793
+     ],
+     "glyph_rot_deg": 3.83,
+     "glyph_scale": 0.922,
+     "mag": 0.634,
+     "lit_t": 210.0,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.679098,
+      0.733391,
+      -0.031043
+     ],
+     "glyph_rot_deg": 1.09,
+     "glyph_scale": 0.983,
+     "mag": 0.992,
+     "lit_t": 210.12,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      0.686628,
+      0.725724,
+      -0.043211
+     ],
+     "glyph_rot_deg": 4.96,
+     "glyph_scale": 0.947,
+     "mag": 0.906,
+     "lit_t": 210.24,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "phrase": "ららららららら",
+   "source": "曲G",
+   "center_az_deg": 31.0,
+   "center_el_deg": 0.8,
+   "size_deg": 5.0,
+   "rot_deg": 6,
+   "lit_cut": 5,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.476748,
+      0.878788,
+      0.021035
+     ],
+     "glyph_rot_deg": 1.61,
+     "glyph_scale": 0.923,
+     "mag": 1.0,
+     "lit_t": 212.6471,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.491329,
+      0.870236,
+      0.035854
+     ],
+     "glyph_rot_deg": -8.07,
+     "glyph_scale": 0.985,
+     "mag": 0.57,
+     "lit_t": 212.7671,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.498161,
+      0.866898,
+      0.017957
+     ],
+     "glyph_rot_deg": -8.69,
+     "glyph_scale": 1.057,
+     "mag": 0.669,
+     "lit_t": 213.2353,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.511725,
+      0.85914,
+      0.004053
+     ],
+     "glyph_rot_deg": -1.67,
+     "glyph_scale": 1.0,
+     "mag": 0.784,
+     "lit_t": 213.5294,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.533829,
+      0.84539,
+      0.018511
+     ],
+     "glyph_rot_deg": 2.76,
+     "glyph_scale": 0.944,
+     "mag": 0.944,
+     "lit_t": 214.4118,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.540286,
+      0.841438,
+      -0.008567
+     ],
+     "glyph_rot_deg": 8.09,
+     "glyph_scale": 0.944,
+     "mag": 0.786,
+     "lit_t": 215.0,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.55092,
+      0.834511,
+      0.008839
+     ],
+     "glyph_rot_deg": 6.48,
+     "glyph_scale": 0.988,
+     "mag": 0.726,
+     "lit_t": 215.2941,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "phrase": "らららららららら",
+   "source": "この曲 2A",
+   "center_az_deg": 45.5,
+   "center_el_deg": 0.4,
+   "size_deg": 4.6,
+   "rot_deg": 8,
+   "lit_cut": 6,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.682058,
+      0.73129,
+      -0.003529
+     ],
+     "glyph_rot_deg": 7.74,
+     "glyph_scale": 0.954,
+     "mag": 1.0,
+     "lit_t": 216.1765,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.694176,
+      0.719789,
+      0.004803
+     ],
+     "glyph_rot_deg": -6.75,
+     "glyph_scale": 1.042,
+     "mag": 0.605,
+     "lit_t": 216.7647,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.698762,
+      0.715045,
+      0.021013
+     ],
+     "glyph_rot_deg": -0.89,
+     "glyph_scale": 1.061,
+     "mag": 0.572,
+     "lit_t": 217.0588,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.706253,
+      0.707952,
+      0.003225
+     ],
+     "glyph_rot_deg": -10.85,
+     "glyph_scale": 1.059,
+     "mag": 0.922,
+     "lit_t": 217.6471,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.717101,
+      0.696877,
+      0.011317
+     ],
+     "glyph_rot_deg": 5.73,
+     "glyph_scale": 0.932,
+     "mag": 0.902,
+     "lit_t": 217.9412,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.727683,
+      0.685895,
+      -0.005041
+     ],
+     "glyph_rot_deg": -9.07,
+     "glyph_scale": 1.014,
+     "mag": 0.797,
+     "lit_t": 218.2353,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.736056,
+      0.676918,
+      0.002162
+     ],
+     "glyph_rot_deg": 8.24,
+     "glyph_scale": 0.946,
+     "mag": 0.772,
+     "lit_t": 218.5294,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      0.741239,
+      0.670884,
+      0.021874
+     ],
+     "glyph_rot_deg": 7.35,
+     "glyph_scale": 1.033,
+     "mag": 0.811,
+     "lit_t": 218.8235,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "phrase": "ららららら",
+   "source": "曲F",
+   "center_az_deg": -73.5,
+   "center_el_deg": 2.6,
+   "size_deg": 3.8,
+   "rot_deg": -4,
+   "lit_cut": 7,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.967031,
+      0.253489,
+      0.024391
+     ],
+     "glyph_rot_deg": 3.16,
+     "glyph_scale": 1.034,
+     "mag": 1.0,
+     "lit_t": 219.7059,
+     "peel_t": 223.82
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.964249,
+      0.260597,
+      0.048097
+     ],
+     "glyph_rot_deg": -1.91,
+     "glyph_scale": 0.994,
+     "mag": 0.754,
+     "lit_t": 220.5882,
+     "peel_t": 223.9
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.957519,
+      0.286175,
+      0.035516
+     ],
+     "glyph_rot_deg": 10.69,
+     "glyph_scale": 1.024,
+     "mag": 0.774,
+     "lit_t": 221.1765,
+     "peel_t": 223.98
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.951318,
+      0.30415,
+      0.049861
+     ],
+     "glyph_rot_deg": 1.35,
+     "glyph_scale": 1.036,
+     "mag": 0.774,
+     "lit_t": 221.4706,
+     "peel_t": 224.06
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.947052,
+      0.313612,
+      0.068851
+     ],
+     "glyph_rot_deg": -7.43,
+     "glyph_scale": 1.0,
+     "mag": 0.935,
+     "lit_t": 222.3529,
+     "peel_t": 224.14
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "phrase": "ららららららら",
+   "source": "曲I",
+   "center_az_deg": -80.0,
+   "center_el_deg": 6.5,
+   "size_deg": 4.6,
+   "rot_deg": 18,
+   "lit_cut": 7,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.980584,
+      0.139672,
+      0.137645
+     ],
+     "glyph_rot_deg": 6.94,
+     "glyph_scale": 1.026,
+     "mag": 1.0,
+     "lit_t": 222.9412,
+     "peel_t": 224.32
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.981603,
+      0.151141,
+      0.116669
+     ],
+     "glyph_rot_deg": -2.67,
+     "glyph_scale": 1.073,
+     "mag": 0.587,
+     "lit_t": 223.2353,
+     "peel_t": 224.4
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.975822,
+      0.170938,
+      0.136202
+     ],
+     "glyph_rot_deg": 3.3,
+     "glyph_scale": 1.014,
+     "mag": 0.563,
+     "lit_t": 223.5294,
+     "peel_t": 224.48
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.979645,
+      0.169934,
+      0.106854
+     ],
+     "glyph_rot_deg": 7.96,
+     "glyph_scale": 0.967,
+     "mag": 0.782,
+     "lit_t": 223.8235,
+     "peel_t": 224.56
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.976096,
+      0.184121,
+      0.115481
+     ],
+     "glyph_rot_deg": 1.32,
+     "glyph_scale": 1.017,
+     "mag": 0.717,
+     "lit_t": 224.1176,
+     "peel_t": 224.64
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.979432,
+      0.182285,
+      0.08652
+     ],
+     "glyph_rot_deg": 0.8,
+     "glyph_scale": 0.98,
+     "mag": 0.74,
+     "lit_t": 224.23760000000001,
+     "peel_t": 224.72
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.973475,
+      0.209155,
+      0.092742
+     ],
+     "glyph_rot_deg": -7.22,
+     "glyph_scale": 1.032,
+     "mag": 0.728,
+     "lit_t": 224.35760000000002,
+     "peel_t": 224.79999999999998
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "phrase": "らららららららら",
+   "source": "この曲 2B",
+   "center_az_deg": -18.0,
+   "center_el_deg": 9.0,
+   "size_deg": 4.2,
+   "rot_deg": 10,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.338146,
+      0.926578,
+      0.164651
+     ],
+     "glyph_rot_deg": -7.52,
+     "glyph_scale": 1.014,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.328781,
+      0.9267,
+      0.182015
+     ],
+     "glyph_rot_deg": 10.77,
+     "glyph_scale": 1.029,
+     "mag": 0.75,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.318132,
+      0.934388,
+      0.160345
+     ],
+     "glyph_rot_deg": 11.58,
+     "glyph_scale": 1.031,
+     "mag": 0.614,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.307602,
+      0.937288,
+      0.163928
+     ],
+     "glyph_rot_deg": 6.0,
+     "glyph_scale": 0.937,
+     "mag": 0.592,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.297843,
+      0.94292,
+      0.148967
+     ],
+     "glyph_rot_deg": -1.36,
+     "glyph_scale": 1.058,
+     "mag": 0.867,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.289304,
+      0.944425,
+      0.156091
+     ],
+     "glyph_rot_deg": 1.3,
+     "glyph_scale": 0.933,
+     "mag": 0.681,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.288205,
+      0.947967,
+      0.135262
+     ],
+     "glyph_rot_deg": 0.16,
+     "glyph_scale": 1.055,
+     "mag": 0.948,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      -0.272818,
+      0.951858,
+      0.139771
+     ],
+     "glyph_rot_deg": -7.85,
+     "glyph_scale": 1.023,
+     "mag": 0.688,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "phrase": "ららららら",
+   "source": "この曲 2B",
+   "center_az_deg": -4.0,
+   "center_el_deg": 3.0,
+   "size_deg": 2.8,
+   "rot_deg": -12,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.099827,
+      0.993513,
+      0.054471
+     ],
+     "glyph_rot_deg": -7.37,
+     "glyph_scale": 0.964,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.077232,
+      0.995851,
+      0.04812
+     ],
+     "glyph_rot_deg": -11.8,
+     "glyph_scale": 0.951,
+     "mag": 0.724,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.068355,
+      0.995564,
+      0.064646
+     ],
+     "glyph_rot_deg": 1.71,
+     "glyph_scale": 0.955,
+     "mag": 0.895,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.052252,
+      0.997936,
+      0.037332
+     ],
+     "glyph_rot_deg": 5.92,
+     "glyph_scale": 1.068,
+     "mag": 0.662,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.050561,
+      0.99709,
+      0.057058
+     ],
+     "glyph_rot_deg": -2.16,
+     "glyph_scale": 1.012,
+     "mag": 0.965,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "phrase": "ららららららら",
+   "source": "この曲 2B",
+   "center_az_deg": -52.0,
+   "center_el_deg": 8.5,
+   "size_deg": 3.8,
+   "rot_deg": 4,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.804162,
+      0.581389,
+      0.123736
+     ],
+     "glyph_rot_deg": 8.54,
+     "glyph_scale": 1.07,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.792694,
+      0.592762,
+      0.142369
+     ],
+     "glyph_rot_deg": -2.89,
+     "glyph_scale": 0.951,
+     "mag": 0.755,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.784826,
+      0.601951,
+      0.147321
+     ],
+     "glyph_rot_deg": 9.86,
+     "glyph_scale": 0.929,
+     "mag": 0.647,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.77529,
+      0.607919,
+      0.171345
+     ],
+     "glyph_rot_deg": 2.99,
+     "glyph_scale": 0.93,
+     "mag": 0.943,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.773675,
+      0.615942,
+      0.148469
+     ],
+     "glyph_rot_deg": -10.32,
+     "glyph_scale": 1.046,
+     "mag": 0.803,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.762561,
+      0.627563,
+      0.157054
+     ],
+     "glyph_rot_deg": 7.41,
+     "glyph_scale": 1.08,
+     "mag": 0.668,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.760381,
+      0.633305,
+      0.14403
+     ],
+     "glyph_rot_deg": -2.02,
+     "glyph_scale": 1.074,
+     "mag": 0.808,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "phrase": "ららららららら",
+   "source": "曲B",
+   "center_az_deg": -27.0,
+   "center_el_deg": 9.5,
+   "size_deg": 4.0,
+   "rot_deg": -6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.480509,
+      0.865523,
+      0.141352
+     ],
+     "glyph_rot_deg": 9.07,
+     "glyph_scale": 1.026,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.461675,
+      0.877418,
+      0.130359
+     ],
+     "glyph_rot_deg": -4.94,
+     "glyph_scale": 1.008,
+     "mag": 0.6,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.457855,
+      0.876059,
+      0.151293
+     ],
+     "glyph_rot_deg": 2.85,
+     "glyph_scale": 0.921,
+     "mag": 0.714,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.443519,
+      0.880239,
+      0.168731
+     ],
+     "glyph_rot_deg": 8.89,
+     "glyph_scale": 0.943,
+     "mag": 0.794,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.438372,
+      0.87807,
+      0.191891
+     ],
+     "glyph_rot_deg": -10.08,
+     "glyph_scale": 1.073,
+     "mag": 0.678,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.431962,
+      0.883671,
+      0.180374
+     ],
+     "glyph_rot_deg": -10.44,
+     "glyph_scale": 0.925,
+     "mag": 0.741,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.419007,
+      0.887706,
+      0.190814
+     ],
+     "glyph_rot_deg": 6.44,
+     "glyph_scale": 1.055,
+     "mag": 0.92,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "phrase": "ららららら",
+   "source": "曲B",
+   "center_az_deg": -46.0,
+   "center_el_deg": -6.5,
+   "size_deg": 3.2,
+   "rot_deg": 12,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.732319,
+      0.674246,
+      -0.095401
+     ],
+     "glyph_rot_deg": -10.57,
+     "glyph_scale": 0.949,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.727323,
+      0.675221,
+      -0.122795
+     ],
+     "glyph_rot_deg": 7.21,
+     "glyph_scale": 1.041,
+     "mag": 0.983,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.718632,
+      0.688094,
+      -0.100476
+     ],
+     "glyph_rot_deg": 2.96,
+     "glyph_scale": 1.049,
+     "mag": 0.697,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.700212,
+      0.701608,
+      -0.132098
+     ],
+     "glyph_rot_deg": 6.16,
+     "glyph_scale": 0.94,
+     "mag": 0.887,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.693992,
+      0.710727,
+      -0.11507
+     ],
+     "glyph_rot_deg": -1.97,
+     "glyph_scale": 0.954,
+     "mag": 0.61,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "phrase": "らららららら",
+   "source": "曲D",
+   "center_az_deg": -60.0,
+   "center_el_deg": -2.0,
+   "size_deg": 3.0,
+   "rot_deg": -10,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.880004,
+      0.474177,
+      -0.02738
+     ],
+     "glyph_rot_deg": 1.75,
+     "glyph_scale": 0.971,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.874245,
+      0.483626,
+      -0.042451
+     ],
+     "glyph_rot_deg": 9.55,
+     "glyph_scale": 1.05,
+     "mag": 0.685,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.865562,
+      0.498524,
+      -0.047713
+     ],
+     "glyph_rot_deg": -8.96,
+     "glyph_scale": 1.007,
+     "mag": 0.83,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.861204,
+      0.507486,
+      -0.028035
+     ],
+     "glyph_rot_deg": -1.35,
+     "glyph_scale": 0.972,
+     "mag": 0.616,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.857005,
+      0.513825,
+      -0.03908
+     ],
+     "glyph_rot_deg": -5.86,
+     "glyph_scale": 1.068,
+     "mag": 0.578,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.853866,
+      0.519907,
+      -0.024698
+     ],
+     "glyph_rot_deg": 3.29,
+     "glyph_scale": 1.066,
+     "mag": 0.956,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": 12,
+   "phrase": "ららららららら",
+   "source": "曲C",
+   "center_az_deg": 12.0,
+   "center_el_deg": 7.0,
+   "size_deg": 3.6,
+   "rot_deg": 8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.180598,
+      0.971192,
+      0.155468
+     ],
+     "glyph_rot_deg": 1.8,
+     "glyph_scale": 0.979,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.18305,
+      0.973952,
+      0.133828
+     ],
+     "glyph_rot_deg": -0.05,
+     "glyph_scale": 0.991,
+     "mag": 0.889,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.196778,
+      0.973386,
+      0.117462
+     ],
+     "glyph_rot_deg": 8.86,
+     "glyph_scale": 0.968,
+     "mag": 0.983,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.200455,
+      0.974517,
+      0.100671
+     ],
+     "glyph_rot_deg": -4.26,
+     "glyph_scale": 1.04,
+     "mag": 0.996,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.218013,
+      0.968881,
+      0.117218
+     ],
+     "glyph_rot_deg": 9.93,
+     "glyph_scale": 0.952,
+     "mag": 0.616,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.226726,
+      0.96768,
+      0.110415
+     ],
+     "glyph_rot_deg": -6.69,
+     "glyph_scale": 1.056,
+     "mag": 0.561,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.238417,
+      0.964004,
+      0.117701
+     ],
+     "glyph_rot_deg": -5.3,
+     "glyph_scale": 1.041,
+     "mag": 0.781,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 13,
+   "phrase": "らららららら",
+   "source": "曲C",
+   "center_az_deg": 21.0,
+   "center_el_deg": -8.0,
+   "size_deg": 3.2,
+   "rot_deg": -8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.324954,
+      0.936204,
+      -0.133891
+     ],
+     "glyph_rot_deg": -8.21,
+     "glyph_scale": 1.066,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.346126,
+      0.926245,
+      -0.149224
+     ],
+     "glyph_rot_deg": 6.85,
+     "glyph_scale": 1.025,
+     "mag": 0.985,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.351839,
+      0.927775,
+      -0.124271
+     ],
+     "glyph_rot_deg": -10.5,
+     "glyph_scale": 0.965,
+     "mag": 0.617,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.358294,
+      0.922795,
+      -0.141685
+     ],
+     "glyph_rot_deg": -11.09,
+     "glyph_scale": 0.949,
+     "mag": 0.657,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.37005,
+      0.916306,
+      -0.15312
+     ],
+     "glyph_rot_deg": 2.36,
+     "glyph_scale": 0.972,
+     "mag": 0.863,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.37756,
+      0.916432,
+      -0.132667
+     ],
+     "glyph_rot_deg": -7.3,
+     "glyph_scale": 1.021,
+     "mag": 0.939,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": 14,
+   "phrase": "らららら",
+   "source": "曲G",
+   "center_az_deg": 51.0,
+   "center_el_deg": -6.0,
+   "size_deg": 2.4,
+   "rot_deg": 6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.758287,
+      0.642706,
+      -0.109226
+     ],
+     "glyph_rot_deg": 1.87,
+     "glyph_scale": 1.016,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.764967,
+      0.631436,
+      -0.126942
+     ],
+     "glyph_rot_deg": 7.06,
+     "glyph_scale": 0.984,
+     "mag": 0.702,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.77937,
+      0.619177,
+      -0.095928
+     ],
+     "glyph_rot_deg": -6.03,
+     "glyph_scale": 1.057,
+     "mag": 0.951,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.78811,
+      0.609509,
+      -0.085908
+     ],
+     "glyph_rot_deg": 5.36,
+     "glyph_scale": 1.014,
+     "mag": 0.683,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": 15,
+   "phrase": "らららららららら",
+   "source": "曲G",
+   "center_az_deg": 16.0,
+   "center_el_deg": -7.0,
+   "size_deg": 4.0,
+   "rot_deg": -4,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.241071,
+      0.963629,
+      -0.115339
+     ],
+     "glyph_rot_deg": 11.29,
+     "glyph_scale": 1.037,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.249525,
+      0.960907,
+      -0.119982
+     ],
+     "glyph_rot_deg": -5.74,
+     "glyph_scale": 1.057,
+     "mag": 0.788,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.259365,
+      0.959559,
+      -0.109436
+     ],
+     "glyph_rot_deg": -10.83,
+     "glyph_scale": 1.009,
+     "mag": 0.637,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.271294,
+      0.955625,
+      -0.114806
+     ],
+     "glyph_rot_deg": 5.91,
+     "glyph_scale": 1.034,
+     "mag": 0.573,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.276685,
+      0.953167,
+      -0.122142
+     ],
+     "glyph_rot_deg": -6.88,
+     "glyph_scale": 0.936,
+     "mag": 0.677,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.285486,
+      0.950003,
+      -0.126461
+     ],
+     "glyph_rot_deg": 10.8,
+     "glyph_scale": 1.024,
+     "mag": 0.725,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.295978,
+      0.94461,
+      -0.141805
+     ],
+     "glyph_rot_deg": 5.16,
+     "glyph_scale": 1.044,
+     "mag": 0.68,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      0.308595,
+      0.942986,
+      -0.124686
+     ],
+     "glyph_rot_deg": -5.49,
+     "glyph_scale": 0.993,
+     "mag": 0.635,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 16,
+   "phrase": "ららららら",
+   "source": "曲E",
+   "center_az_deg": 38.0,
+   "center_el_deg": 5.5,
+   "size_deg": 3.0,
+   "rot_deg": 10,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.595751,
+      0.79539,
+      0.111512
+     ],
+     "glyph_rot_deg": -9.97,
+     "glyph_scale": 1.062,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.600767,
+      0.79419,
+      0.091324
+     ],
+     "glyph_rot_deg": 0.01,
+     "glyph_scale": 1.073,
+     "mag": 0.98,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.608622,
+      0.786849,
+      0.102216
+     ],
+     "glyph_rot_deg": -5.09,
+     "glyph_scale": 1.079,
+     "mag": 0.831,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.622427,
+      0.778239,
+      0.08324
+     ],
+     "glyph_rot_deg": -1.4,
+     "glyph_scale": 0.993,
+     "mag": 0.612,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.635903,
+      0.766405,
+      0.090832
+     ],
+     "glyph_rot_deg": -10.27,
+     "glyph_scale": 1.063,
+     "mag": 0.979,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "id": 17,
+   "phrase": "らららららら",
+   "source": "曲E",
+   "center_az_deg": 2.0,
+   "center_el_deg": -6.0,
+   "size_deg": 3.4,
+   "rot_deg": -6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.006356,
+      0.99344,
+      -0.114176
+     ],
+     "glyph_rot_deg": -0.32,
+     "glyph_scale": 0.964,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.015058,
+      0.991475,
+      -0.129422
+     ],
+     "glyph_rot_deg": -5.02,
+     "glyph_scale": 1.068,
+     "mag": 0.979,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.032534,
+      0.993259,
+      -0.111255
+     ],
+     "glyph_rot_deg": 10.52,
+     "glyph_scale": 0.987,
+     "mag": 0.62,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.038062,
+      0.995296,
+      -0.089092
+     ],
+     "glyph_rot_deg": -3.3,
+     "glyph_scale": 0.942,
+     "mag": 0.891,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.052994,
+      0.993968,
+      -0.09602
+     ],
+     "glyph_rot_deg": 2.42,
+     "glyph_scale": 0.945,
+     "mag": 0.66,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.063185,
+      0.994202,
+      -0.087008
+     ],
+     "glyph_rot_deg": 11.05,
+     "glyph_scale": 1.029,
+     "mag": 0.899,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": 18,
+   "phrase": "らららら",
+   "source": "曲H",
+   "center_az_deg": -86.0,
+   "center_el_deg": -9.0,
+   "size_deg": 2.6,
+   "rot_deg": 8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.987304,
+      0.044509,
+      -0.15248
+     ],
+     "glyph_rot_deg": 3.59,
+     "glyph_scale": 0.931,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.984717,
+      0.058841,
+      -0.16392
+     ],
+     "glyph_rot_deg": -0.3,
+     "glyph_scale": 0.926,
+     "mag": 0.582,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.985894,
+      0.083783,
+      -0.144889
+     ],
+     "glyph_rot_deg": -0.62,
+     "glyph_scale": 1.017,
+     "mag": 0.958,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.982436,
+      0.088405,
+      -0.164327
+     ],
+     "glyph_rot_deg": 0.74,
+     "glyph_scale": 1.024,
+     "mag": 0.601,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": 19,
+   "phrase": "ららららら",
+   "source": "曲H",
+   "center_az_deg": -63.0,
+   "center_el_deg": 10.5,
+   "size_deg": 3.0,
+   "rot_deg": -8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.885442,
+      0.424386,
+      0.189443
+     ],
+     "glyph_rot_deg": 0.19,
+     "glyph_scale": 0.961,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.883956,
+      0.436302,
+      0.168115
+     ],
+     "glyph_rot_deg": 7.59,
+     "glyph_scale": 0.971,
+     "mag": 0.935,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.87784,
+      0.440069,
+      0.189042
+     ],
+     "glyph_rot_deg": 10.87,
+     "glyph_scale": 0.936,
+     "mag": 0.651,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.871217,
+      0.459994,
+      0.171427
+     ],
+     "glyph_rot_deg": 8.61,
+     "glyph_scale": 1.049,
+     "mag": 0.793,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.860959,
+      0.470665,
+      0.192935
+     ],
+     "glyph_rot_deg": 11.13,
+     "glyph_scale": 0.961,
+     "mag": 0.569,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "id": 20,
+   "phrase": "ららららららら",
+   "source": "曲I",
+   "center_az_deg": -68.0,
+   "center_el_deg": 15.0,
+   "size_deg": 4.4,
+   "rot_deg": 6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.915342,
+      0.324249,
+      0.23877
+     ],
+     "glyph_rot_deg": 6.36,
+     "glyph_scale": 0.992,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.907013,
+      0.341598,
+      0.246249
+     ],
+     "glyph_rot_deg": 3.58,
+     "glyph_scale": 1.075,
+     "mag": 0.863,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.898512,
+      0.351468,
+      0.262959
+     ],
+     "glyph_rot_deg": -5.76,
+     "glyph_scale": 1.064,
+     "mag": 0.657,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.896768,
+      0.359781,
+      0.257612
+     ],
+     "glyph_rot_deg": 10.11,
+     "glyph_scale": 1.068,
+     "mag": 0.648,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.886788,
+      0.373503,
+      0.272218
+     ],
+     "glyph_rot_deg": -9.88,
+     "glyph_scale": 0.93,
+     "mag": 0.614,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.884046,
+      0.385365,
+      0.264493
+     ],
+     "glyph_rot_deg": 4.81,
+     "glyph_scale": 0.921,
+     "mag": 0.937,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.878097,
+      0.395907,
+      0.268706
+     ],
+     "glyph_rot_deg": 0.34,
+     "glyph_scale": 1.025,
+     "mag": 0.926,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 21,
+   "phrase": "らららららら",
+   "source": "曲C",
+   "center_az_deg": -41.0,
+   "center_el_deg": -10.0,
+   "size_deg": 3.0,
+   "rot_deg": 8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.661664,
+      0.731455,
+      -0.164844
+     ],
+     "glyph_rot_deg": -11.42,
+     "glyph_scale": 0.987,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.658386,
+      0.730814,
+      -0.18011
+     ],
+     "glyph_rot_deg": 6.92,
+     "glyph_scale": 0.946,
+     "mag": 0.639,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.650636,
+      0.736068,
+      -0.186754
+     ],
+     "glyph_rot_deg": -1.12,
+     "glyph_scale": 1.036,
+     "mag": 0.941,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.647486,
+      0.743062,
+      -0.169177
+     ],
+     "glyph_rot_deg": 5.85,
+     "glyph_scale": 0.985,
+     "mag": 0.941,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.636113,
+      0.754082,
+      -0.163464
+     ],
+     "glyph_rot_deg": 9.16,
+     "glyph_scale": 1.036,
+     "mag": 0.918,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.621497,
+      0.763083,
+      -0.17733
+     ],
+     "glyph_rot_deg": 10.63,
+     "glyph_scale": 1.038,
+     "mag": 0.92,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": 22,
+   "phrase": "らららららららら",
+   "source": "曲A",
+   "center_az_deg": -21.0,
+   "center_el_deg": -10.5,
+   "size_deg": 4.2,
+   "rot_deg": -6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.380959,
+      0.9019,
+      -0.203583
+     ],
+     "glyph_rot_deg": -1.0,
+     "glyph_scale": 1.07,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.373539,
+      0.909989,
+      -0.17997
+     ],
+     "glyph_rot_deg": 3.34,
+     "glyph_scale": 1.038,
+     "mag": 0.666,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.364935,
+      0.911118,
+      -0.191536
+     ],
+     "glyph_rot_deg": -3.56,
+     "glyph_scale": 0.996,
+     "mag": 0.572,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.359607,
+      0.916727,
+      -0.174051
+     ],
+     "glyph_rot_deg": -0.0,
+     "glyph_scale": 0.939,
+     "mag": 0.986,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.35221,
+      0.917481,
+      -0.184868
+     ],
+     "glyph_rot_deg": -8.83,
+     "glyph_scale": 1.016,
+     "mag": 0.886,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.343152,
+      0.922527,
+      -0.176607
+     ],
+     "glyph_rot_deg": -6.24,
+     "glyph_scale": 1.077,
+     "mag": 0.766,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.324371,
+      0.927491,
+      -0.18586
+     ],
+     "glyph_rot_deg": -8.91,
+     "glyph_scale": 0.942,
+     "mag": 0.857,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      -0.319242,
+      0.933909,
+      -0.160928
+     ],
+     "glyph_rot_deg": 11.03,
+     "glyph_scale": 0.959,
+     "mag": 0.91,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 23,
+   "phrase": "らららららららら",
+   "source": "曲D",
+   "center_az_deg": -45.0,
+   "center_el_deg": 4.0,
+   "size_deg": 3.8,
+   "rot_deg": 10,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.727397,
+      0.681803,
+      0.07771
+     ],
+     "glyph_rot_deg": -9.75,
+     "glyph_scale": 1.018,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.720413,
+      0.687265,
+      0.093121
+     ],
+     "glyph_rot_deg": -5.67,
+     "glyph_scale": 1.068,
+     "mag": 0.825,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.718685,
+      0.692209,
+      0.065866
+     ],
+     "glyph_rot_deg": -4.82,
+     "glyph_scale": 0.934,
+     "mag": 0.74,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.707396,
+      0.7022,
+      0.080666
+     ],
+     "glyph_rot_deg": -9.07,
+     "glyph_scale": 0.925,
+     "mag": 0.563,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.703184,
+      0.709127,
+      0.051682
+     ],
+     "glyph_rot_deg": 7.35,
+     "glyph_scale": 0.951,
+     "mag": 0.923,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.693723,
+      0.716157,
+      0.076601
+     ],
+     "glyph_rot_deg": -4.26,
+     "glyph_scale": 1.049,
+     "mag": 0.558,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      -0.685291,
+      0.725362,
+      0.065014
+     ],
+     "glyph_rot_deg": -7.45,
+     "glyph_scale": 0.93,
+     "mag": 0.794,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      -0.685025,
+      0.726989,
+      0.0472
+     ],
+     "glyph_rot_deg": -3.37,
+     "glyph_scale": 0.988,
+     "mag": 0.631,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 24,
+   "phrase": "らららら",
+   "source": "曲G",
+   "center_az_deg": -56.0,
+   "center_el_deg": -11.0,
+   "size_deg": 2.4,
+   "rot_deg": -8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.818278,
+      0.533445,
+      -0.214145
+     ],
+     "glyph_rot_deg": -10.9,
+     "glyph_scale": 0.98,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.821356,
+      0.539144,
+      -0.186272
+     ],
+     "glyph_rot_deg": 6.78,
+     "glyph_scale": 0.996,
+     "mag": 0.916,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.809068,
+      0.554541,
+      -0.194662
+     ],
+     "glyph_rot_deg": 9.49,
+     "glyph_scale": 0.989,
+     "mag": 0.679,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.805709,
+      0.567995,
+      -0.167969
+     ],
+     "glyph_rot_deg": 5.22,
+     "glyph_scale": 0.929,
+     "mag": 0.8,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": 25,
+   "phrase": "らららら",
+   "source": "曲E",
+   "center_az_deg": -92.0,
+   "center_el_deg": 2.0,
+   "size_deg": 2.4,
+   "rot_deg": 6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.997577,
+      -0.054518,
+      0.043229
+     ],
+     "glyph_rot_deg": -3.83,
+     "glyph_scale": 1.046,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.998633,
+      -0.04052,
+      0.03303
+     ],
+     "glyph_rot_deg": -10.73,
+     "glyph_scale": 0.93,
+     "mag": 0.67,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.998574,
+      -0.029422,
+      0.044544
+     ],
+     "glyph_rot_deg": 5.98,
+     "glyph_scale": 1.059,
+     "mag": 0.697,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.999711,
+      -0.015033,
+      0.018776
+     ],
+     "glyph_rot_deg": -3.82,
+     "glyph_scale": 0.997,
+     "mag": 0.642,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": 26,
+   "phrase": "らららららららら",
+   "source": "曲A",
+   "center_az_deg": 47.0,
+   "center_el_deg": -10.0,
+   "size_deg": 4.0,
+   "rot_deg": 8,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.701147,
+      0.696298,
+      -0.153496
+     ],
+     "glyph_rot_deg": 7.09,
+     "glyph_scale": 0.961,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.704604,
+      0.68971,
+      -0.166829
+     ],
+     "glyph_rot_deg": 8.87,
+     "glyph_scale": 0.931,
+     "mag": 0.591,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.71459,
+      0.680682,
+      -0.161347
+     ],
+     "glyph_rot_deg": -6.16,
+     "glyph_scale": 1.052,
+     "mag": 0.828,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.713404,
+      0.676486,
+      -0.182813
+     ],
+     "glyph_rot_deg": -2.83,
+     "glyph_scale": 0.974,
+     "mag": 0.599,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.718902,
+      0.668813,
+      -0.189391
+     ],
+     "glyph_rot_deg": -9.32,
+     "glyph_scale": 1.027,
+     "mag": 0.601,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.729052,
+      0.661694,
+      -0.175055
+     ],
+     "glyph_rot_deg": 8.72,
+     "glyph_scale": 1.015,
+     "mag": 0.585,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.734496,
+      0.653374,
+      -0.183353
+     ],
+     "glyph_rot_deg": 2.81,
+     "glyph_scale": 0.976,
+     "mag": 0.753,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 7,
+     "glyph": "ら",
+     "vec": [
+      0.744016,
+      0.64443,
+      -0.176495
+     ],
+     "glyph_rot_deg": 6.81,
+     "glyph_scale": 1.039,
+     "mag": 0.684,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": 27,
+   "phrase": "らららららら",
+   "source": "曲I",
+   "center_az_deg": -88.0,
+   "center_el_deg": -5.0,
+   "size_deg": 3.0,
+   "rot_deg": -6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.99344,
+      0.011752,
+      -0.113751
+     ],
+     "glyph_rot_deg": 8.05,
+     "glyph_scale": 1.043,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.996008,
+      0.016252,
+      -0.087768
+     ],
+     "glyph_rot_deg": 8.94,
+     "glyph_scale": 0.951,
+     "mag": 0.775,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.996571,
+      0.028685,
+      -0.07761
+     ],
+     "glyph_rot_deg": -0.56,
+     "glyph_scale": 1.007,
+     "mag": 0.989,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.995733,
+      0.039639,
+      -0.083339
+     ],
+     "glyph_rot_deg": -4.96,
+     "glyph_scale": 1.036,
+     "mag": 0.63,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.995852,
+      0.050835,
+      -0.075458
+     ],
+     "glyph_rot_deg": 7.9,
+     "glyph_scale": 1.059,
+     "mag": 0.657,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.994499,
+      0.061392,
+      -0.08487
+     ],
+     "glyph_rot_deg": 9.81,
+     "glyph_scale": 1.007,
+     "mag": 0.926,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": 28,
+   "phrase": "ららららららら",
+   "source": "曲A",
+   "center_az_deg": 54.0,
+   "center_el_deg": 3.0,
+   "size_deg": 3.6,
+   "rot_deg": -10,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.784918,
+      0.614623,
+      0.078375
+     ],
+     "glyph_rot_deg": -10.12,
+     "glyph_scale": 1.024,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.789481,
+      0.609922,
+      0.068667
+     ],
+     "glyph_rot_deg": -8.27,
+     "glyph_scale": 0.938,
+     "mag": 0.805,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.803433,
+      0.592783,
+      0.055708
+     ],
+     "glyph_rot_deg": -8.04,
+     "glyph_scale": 0.922,
+     "mag": 0.8,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.810339,
+      0.585009,
+      0.03338
+     ],
+     "glyph_rot_deg": -6.77,
+     "glyph_scale": 0.946,
+     "mag": 0.624,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.815256,
+      0.577643,
+      0.041067
+     ],
+     "glyph_rot_deg": -11.49,
+     "glyph_scale": 1.071,
+     "mag": 0.95,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.823197,
+      0.566643,
+      0.035528
+     ],
+     "glyph_rot_deg": 10.4,
+     "glyph_scale": 0.977,
+     "mag": 0.681,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.826412,
+      0.560522,
+      0.053453
+     ],
+     "glyph_rot_deg": 6.23,
+     "glyph_scale": 0.957,
+     "mag": 0.808,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 29,
+   "phrase": "らららららら",
+   "source": "曲F",
+   "center_az_deg": -12.0,
+   "center_el_deg": -4.0,
+   "size_deg": 3.0,
+   "rot_deg": 10,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.233787,
+      0.970541,
+      -0.058256
+     ],
+     "glyph_rot_deg": 4.12,
+     "glyph_scale": 1.038,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.221691,
+      0.973779,
+      -0.051054
+     ],
+     "glyph_rot_deg": 9.32,
+     "glyph_scale": 0.978,
+     "mag": 0.92,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.206492,
+      0.976426,
+      -0.062874
+     ],
+     "glyph_rot_deg": 9.49,
+     "glyph_scale": 1.047,
+     "mag": 0.737,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.201983,
+      0.97596,
+      -0.081884
+     ],
+     "glyph_rot_deg": -3.2,
+     "glyph_scale": 0.97,
+     "mag": 0.735,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.193196,
+      0.978416,
+      -0.073327
+     ],
+     "glyph_rot_deg": 5.69,
+     "glyph_scale": 0.934,
+     "mag": 0.865,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.186994,
+      0.978133,
+      -0.091048
+     ],
+     "glyph_rot_deg": -6.32,
+     "glyph_scale": 1.043,
+     "mag": 0.581,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": 30,
+   "phrase": "ららららららら",
+   "source": "曲G",
+   "center_az_deg": 30.0,
+   "center_el_deg": 10.0,
+   "size_deg": 3.8,
+   "rot_deg": -6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      0.459231,
+      0.867859,
+      0.189545
+     ],
+     "glyph_rot_deg": -4.92,
+     "glyph_scale": 0.931,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      0.475898,
+      0.86105,
+      0.179205
+     ],
+     "glyph_rot_deg": -7.09,
+     "glyph_scale": 0.97,
+     "mag": 0.689,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      0.484236,
+      0.859633,
+      0.162932
+     ],
+     "glyph_rot_deg": 5.78,
+     "glyph_scale": 0.935,
+     "mag": 0.947,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      0.492496,
+      0.853589,
+      0.169804
+     ],
+     "glyph_rot_deg": -7.5,
+     "glyph_scale": 0.956,
+     "mag": 0.902,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      0.501442,
+      0.849541,
+      0.163817
+     ],
+     "glyph_rot_deg": 8.82,
+     "glyph_scale": 0.938,
+     "mag": 0.727,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      0.511705,
+      0.839859,
+      0.181094
+     ],
+     "glyph_rot_deg": -2.93,
+     "glyph_scale": 1.045,
+     "mag": 0.783,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 6,
+     "glyph": "ら",
+     "vec": [
+      0.520825,
+      0.836813,
+      0.168775
+     ],
+     "glyph_rot_deg": 7.99,
+     "glyph_scale": 0.958,
+     "mag": 0.737,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "id": 31,
+   "phrase": "らららららら",
+   "source": "この曲 2A",
+   "center_az_deg": -33.0,
+   "center_el_deg": -8.0,
+   "size_deg": 3.2,
+   "rot_deg": 6,
+   "lit_cut": null,
+   "stars": [
+    {
+     "i": 0,
+     "glyph": "ら",
+     "vec": [
+      -0.561571,
+      0.815326,
+      -0.141
+     ],
+     "glyph_rot_deg": -0.4,
+     "glyph_scale": 1.047,
+     "mag": 1.0,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 1,
+     "glyph": "ら",
+     "vec": [
+      -0.551533,
+      0.825434,
+      -0.120287
+     ],
+     "glyph_rot_deg": 9.58,
+     "glyph_scale": 0.975,
+     "mag": 0.847,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 2,
+     "glyph": "ら",
+     "vec": [
+      -0.542693,
+      0.830167,
+      -0.127698
+     ],
+     "glyph_rot_deg": -7.76,
+     "glyph_scale": 0.99,
+     "mag": 0.776,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 3,
+     "glyph": "ら",
+     "vec": [
+      -0.53646,
+      0.829778,
+      -0.153883
+     ],
+     "glyph_rot_deg": -7.22,
+     "glyph_scale": 0.946,
+     "mag": 0.667,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 4,
+     "glyph": "ら",
+     "vec": [
+      -0.528405,
+      0.838089,
+      -0.135628
+     ],
+     "glyph_rot_deg": 2.41,
+     "glyph_scale": 1.023,
+     "mag": 0.965,
+     "lit_t": null,
+     "peel_t": null
+    },
+    {
+     "i": 5,
+     "glyph": "ら",
+     "vec": [
+      -0.514595,
+      0.84306,
+      -0.156336
+     ],
+     "glyph_rot_deg": -8.66,
+     "glyph_scale": 0.953,
+     "mag": 0.819,
+     "lit_t": null,
+     "peel_t": null
+    }
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  }
+ ]
+}

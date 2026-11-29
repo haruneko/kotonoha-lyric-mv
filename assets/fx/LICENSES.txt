@@ -1,0 +1,17 @@
+assets/fx/ 紙のテクスチャ（公開版には画像を入れていない。下の出典から各自で取得し、同じ名前で置く）
+素材の出典とライセンス（2026-11-06 取得）
+
+paper001_height_1080.png / paper001_color_1080.jpg
+  元素材: ambientCG "Paper001" (2K-JPG の Displacement / Color を 1792x1008 に切り抜き → 1920x1080 に拡大、高さマップはグレー化)
+  URL: https://ambientcg.com/view?id=Paper001
+  ライセンス: CC0 1.0 Universal (Public Domain) — https://docs.ambientcg.com/license/
+  備考: 右端の黒い斑点を避けて左側を切り抜いた。tools/fx.py の paper プリセットの既定。
+
+paper005_height_1080.png / paper005_color_1080.jpg
+  元素材: ambientCG "Paper005"（しわのある紙）(2K-JPG の Displacement / Color を 2048x1152 に切り抜き → 1920x1080)
+  URL: https://ambientcg.com/view?id=Paper005
+  ライセンス: CC0 1.0 Universal (Public Domain) — https://docs.ambientcg.com/license/
+  備考: --set paper=paper005 で使える（しわが強いので paper_op 0.1 前後）。
+
+そのほかの補助画像（網点しきい値マップ、パラ、入射光、限定パレット）は tools/fx.py が
+build/fx_cache/ に自前で生成する（外部素材なし）。
